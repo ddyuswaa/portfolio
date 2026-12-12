@@ -1,73 +1,39 @@
-import { useState } from 'react';
-import { NavLink } from 'react-router-dom';
+import { useEffect, useState } from 'react';
+
+const links = [
+  { label: 'Home', href: '#home' },
+  { label: 'About', href: '#about' },
+  { label: 'Skills', href: '#skills' },
+  { label: 'Projects', href: '#projects' },
+  { label: 'Contact', href: '#contact' },
+];
 
 export default function Navbar() {
-  const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const [menuOpen, setMenuOpen] = useState(false);
 
-  const navLinks = [
-    { name: 'Work', path: '/projects' },
-    { name: 'About', path: '/about' },
-    { name: 'Contact', path: '/contact' },
-  ];
+  useEffect(() => {
+    if (!menuOpen) return undefined;
+    const closeOnEscape = (event) => {
+      if (event.key === 'Escape') setMenuOpen(false);
+    };
+    window.addEventListener('keydown', closeOnEscape);
+    return () => window.removeEventListener('keydown', closeOnEscape);
+  }, [menuOpen]);
 
   return (
-    <nav className="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl border-b border-outline-variant/20 transition-all duration-300 ease-in-out">
-      <div className="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-6 max-w-container-max mx-auto">
-        <NavLink to="/" className="font-headline-md text-headline-md font-bold text-on-surface z-50">
-          CREATIVE.DIR
-        </NavLink>
-
-        {/* Desktop Navigation */}
-        <div className="hidden md:flex items-center gap-12">
-          {navLinks.map((link) => (
-            <NavLink 
-              key={link.path}
-              to={link.path} 
-              className={({ isActive }) => 
-                `font-label-sm text-label-sm uppercase tracking-widest transition-colors ${isActive ? 'text-primary font-bold border-b-2 border-primary pb-1' : 'text-on-surface-variant hover:text-on-surface'}`
-              }
-            >
-              {link.name}
-            </NavLink>
-          ))}
-          <NavLink to="/contact" className="bg-primary text-on-primary px-6 py-2 rounded-full font-label-sm hover:opacity-90 transition-opacity duration-300 shadow-lg shadow-primary/20">
-            Let's Talk
-          </NavLink>
-        </div>
-
-        {/* Mobile Menu Toggle */}
-        <button 
-          className="md:hidden text-on-surface z-50"
-          onClick={() => setIsMenuOpen(!isMenuOpen)}
-        >
-          <span className="material-symbols-outlined">
-            {isMenuOpen ? 'close' : 'menu'}
-          </span>
+    <header className="site-header">
+      <div className="site-header__inner site-container">
+        <a className="site-brand" href="#home" onClick={() => setMenuOpen(false)} aria-label="Joshua, home">J<span>.</span></a>
+        <nav className={`site-nav${menuOpen ? ' is-open' : ''}`} id="primary-navigation" aria-label="Main navigation">
+          {links.map((link) => <a key={link.href} href={link.href} onClick={() => setMenuOpen(false)}>{link.label}</a>)}
+        </nav>
+        <button className="menu-toggle" type="button" aria-controls="primary-navigation" aria-expanded={menuOpen}
+          aria-label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'} onClick={() => setMenuOpen((open) => !open)}>
+          <span aria-hidden="true">{menuOpen ? 'Close' : 'Menu'}</span>
+          <span className="menu-toggle__mark" aria-hidden="true">{menuOpen ? '−' : '+'}</span>
         </button>
-
-        {/* Mobile Navigation Overlay */}
-        <div className={`fixed inset-0 bg-surface z-40 flex flex-col items-center justify-center gap-8 transition-transform duration-500 ease-in-out ${isMenuOpen ? 'translate-x-0' : 'translate-x-full'} md:hidden`}>
-          {navLinks.map((link) => (
-            <NavLink 
-              key={link.path}
-              to={link.path} 
-              onClick={() => setIsMenuOpen(false)}
-              className={({ isActive }) => 
-                `font-headline-md text-headline-md uppercase tracking-widest transition-colors ${isActive ? 'text-primary font-bold' : 'text-on-surface-variant'}`
-              }
-            >
-              {link.name}
-            </NavLink>
-          ))}
-          <NavLink 
-            to="/contact" 
-            onClick={() => setIsMenuOpen(false)}
-            className="bg-primary text-on-primary px-12 py-4 rounded-full font-label-sm uppercase tracking-widest shadow-xl shadow-primary/20"
-          >
-            Let's Talk
-          </NavLink>
-        </div>
       </div>
-    </nav>
+    </header>
   );
 }
+
