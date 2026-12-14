@@ -6,7 +6,7 @@ import './index.css';
 function App() {
   return (
     <div className="app-shell">
-      <a className="skip-link" href="#main-content">Skip to content</a>
+      <a className="skip-link" href="#main-content"></a>
       <Navbar />
       <main id="main-content">
         <Home />

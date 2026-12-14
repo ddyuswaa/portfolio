@@ -8,7 +8,7 @@ export default function About() {
         <h2 id="about-title">A little about <span>me.</span></h2>
       </div>
       <div className="about-layout">
-        <p className="about-lead">I’m Joshua, a self-taught Laravel/PHP developer based in the Philippines. I completed an internship at the Municipal of Sta. Cruz, Laguna.</p>
+        <p className="about-lead">I’m Joshua, a self-taught Backend Developer based in the Philippines. I completed an internship at the Municipal of Sta. Cruz, Laguna.</p>
         <Timeline />
       </div>
     </section>
