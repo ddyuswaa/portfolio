@@ -1,11 +1,23 @@
 const groups = [
   {
-    label: 'From your brief',
-    items: ['Laravel', 'PHP'],
+    label: 'Backend',
+    items: ['PHP', 'Laravel', 'Livewire', 'Volt'],
   },
   {
-    label: 'Present in this portfolio codebase',
-    items: ['JavaScript', 'React', 'Vite', 'Tailwind CSS'],
+    label: 'Frontend',
+    items: ['React', 'JavaScript', 'TypeScript', 'HTML', 'CSS', 'Blade', 'Tailwind CSS', 'Vite'],
+  },
+  {
+    label: 'Desktop utilities',
+    items: ['Python (mainly Tkinter)'],
+  },
+  {
+    label: 'Databases',
+    items: ['SQLite', 'MySQL'],
+  },
+  {
+    label: 'AI and design tools I use',
+    items: ['Claude', 'Gemini', 'ChatGPT', 'Codex', 'Grok', 'Qwen', 'Antigravity', 'Stitch'],
   },
 ];
 
@@ -16,7 +28,7 @@ export default function Skills() {
         <div className="section-heading">
           <p className="section-index">02 / SKILLS</p>
           <h2 id="skills-title">Tools I work <span>with.</span></h2>
-          <p className="section-summary">No proficiency ratings or extra technologies added without confirmation.</p>
+          <p className="section-summary">Technologies and tools I use, grouped by area.</p>
         </div>
         <div className="skills-grid">
           {groups.map((group) => (
@@ -27,6 +39,10 @@ export default function Skills() {
               </ul>
             </div>
           ))}
+        </div>
+        <div className="learning-card">
+          <h3>Learning</h3>
+          <p>Coddytech</p>
         </div>
       </div>
     </section>
