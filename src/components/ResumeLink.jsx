@@ -1,4 +1,4 @@
-const RESUME_HREF = `${import.meta.env.BASE_URL}assets/Resume2.pdf`;
+const RESUME_HREF = `${import.meta.env.BASE_URL}assets/Joshua-Regalado-Resume.pdf`;
 
 export default function ResumeLink({ className, onClick, children = 'Resume' }) {
   return (
