@@ -19,6 +19,10 @@ const groups = [
     label: 'AI and design tools I use',
     items: ['Claude', 'Gemini', 'ChatGPT', 'Codex', 'Grok', 'Qwen', 'Antigravity', 'Stitch'],
   },
+  {
+    label: 'Learning',
+    items: ['Coddytech'],
+  },
 ];
 
 export default function Skills() {
@@ -28,7 +32,7 @@ export default function Skills() {
         <div className="section-heading">
           <p className="section-index">02 / SKILLS</p>
           <h2 id="skills-title">Tools I work <span>with.</span></h2>
-          <p className="section-summary">Technologies and tools I use, grouped by area.</p>
+          <p className="section-summary">Technologies, tools, and study platforms in my workflow.</p>
         </div>
         <div className="skills-grid">
           {groups.map((group) => (
@@ -39,10 +43,6 @@ export default function Skills() {
               </ul>
             </div>
           ))}
-        </div>
-        <div className="learning-card">
-          <h3>Learning</h3>
-          <p>Coddytech</p>
         </div>
       </div>
     </section>
