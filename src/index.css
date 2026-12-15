@@ -257,17 +257,23 @@ html.theme-ready .site-footer {
 .contact-note__label { color: var(--accent); }
 .contact-note p { max-width: 26rem; margin: .7rem 0 0; color: var(--muted); font-size: .82rem; line-height: 1.65; }
 .contact-list { margin: 0; border-top: 1px solid var(--line); }
-.contact-list__item { display: flex; justify-content: space-between; gap: 1.2rem; border-bottom: 1px solid var(--line); padding: 1.1rem 0; }
+.contact-list__item { display: flex; align-items: center; justify-content: space-between; gap: 1.2rem; border-bottom: 1px solid var(--line); padding: 1.1rem 0; }
 .contact-list dt { color: var(--muted); font-size: .82rem; }
 .contact-list dd { margin: 0; font-size: .82rem; text-align: right; }
 .contact-link { transition: color .22s ease; }
+.contact-link--social { display: inline-flex; align-items: center; gap: .45rem; }
 .contact-link:hover, .contact-link:focus-visible { color: var(--accent); text-decoration: underline; text-underline-offset: 4px; }
 
 .site-footer { border-top: 1px solid var(--line); }
 .site-footer__inner { display: flex; min-height: 100px; align-items: center; justify-content: space-between; gap: 1.5rem; }
 .site-brand--footer { font-size: 1.15rem; }
 .site-footer p, .back-to-top { margin: 0; color: var(--muted); font-size: .75rem; }
-.back-to-top:hover { color: var(--accent); }
+.site-footer__actions { display: flex; align-items: center; gap: .75rem; }
+.footer-social { display: flex; align-items: center; gap: .15rem; }
+.footer-social__link { display: inline-flex; width: 44px; height: 44px; align-items: center; justify-content: center; color: var(--muted); transition: color .22s ease, transform .22s ease; }
+.footer-social__link:hover, .footer-social__link:focus-visible { color: var(--accent); transform: translateY(-1px); }
+.back-to-top { transition: color .22s ease; }
+.back-to-top:hover, .back-to-top:focus-visible { color: var(--accent); }
 
 @media (max-width: 760px) {
   .site-container { width: min(100% - 2rem, 76rem); }
@@ -288,16 +294,19 @@ html.theme-ready .site-footer {
   .skill-group { min-height: 0; }
   .project-visual { min-height: 230px; }
   .role-stack span { width: 5.4rem; height: 4.8rem; }
+  .contact-list__item { padding: .6rem 0; }
+  .contact-link { display: inline-flex; min-width: 44px; min-height: 44px; align-items: center; }
   .site-footer__inner { min-height: 0; flex-wrap: wrap; padding-block: 1.4rem; }
-  .site-footer p { flex-basis: calc(100% - 4rem); order: 1; }
-  .back-to-top { margin-left: auto; }
+  .site-footer p { flex-basis: 100%; order: 1; }
+  .site-footer__actions { margin-left: auto; }
+  .back-to-top { display: inline-flex; min-height: 44px; align-items: center; }
 }
 
 @media (max-width: 420px) {
   .hero-actions { align-items: stretch; flex-direction: column; gap: .9rem; }
   .hero-actions .text-link { align-self: flex-start; padding-top: .25rem; }
   .hero-copy h1 { font-size: clamp(3rem, 14vw, 4rem); }
-  .contact-list__item { align-items: flex-start; flex-direction: column; gap: .4rem; }
+  .contact-list__item { align-items: flex-start; flex-direction: column; gap: .15rem; }
   .contact-list dd { text-align: left; }
 }
 
