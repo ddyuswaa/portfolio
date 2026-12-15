@@ -1,3 +1,5 @@
+import ResumeLink from './ResumeLink';
+
 export default function Hero() {
   return (
     <section className="hero-section site-container" id="home" aria-labelledby="hero-title">
@@ -12,6 +14,7 @@ export default function Hero() {
         </p>
         <div className="hero-actions hero-sequence hero-sequence--4">
           <a className="button button--primary" href="#projects">View projects <span aria-hidden="true">↘</span></a>
+          <ResumeLink className="button button--secondary" />
           <a className="text-link" href="#contact">Contact <span aria-hidden="true">↗</span></a>
         </div>
       </div>
