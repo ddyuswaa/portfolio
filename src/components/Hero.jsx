@@ -20,12 +20,12 @@ export default function Hero() {
       </div>
 
       <aside className="hero-aside" aria-label="Focus areas">
-        <div className="hero-aside__topline"><span>FOCUS</span><span>01 / 03</span></div>
-        <div className="focus-row"><span className="focus-row__index">01</span><span>Laravel</span></div>
-        <div className="focus-row"><span className="focus-row__index">02</span><span>PHP</span></div>
-        <div className="focus-row"><span className="focus-row__index">03</span><span>Web applications</span></div>
-       <div className="focus-row"><span className="focus-row__index">04</span><span>Backend</span></div>
-        <p className="hero-aside__note">Built around real workflows, not just screens.</p>
+        <div className="hero-aside__topline hero-sequence hero-sequence--2"><span>FOCUS</span><span>01 / 03</span></div>
+        <div className="focus-row hero-sequence hero-sequence--5"><span className="focus-row__index">01</span><span>Laravel</span></div>
+        <div className="focus-row hero-sequence hero-sequence--6"><span className="focus-row__index">02</span><span>PHP</span></div>
+        <div className="focus-row hero-sequence hero-sequence--7"><span className="focus-row__index">03</span><span>Web applications</span></div>
+       <div className="focus-row hero-sequence hero-sequence--8"><span className="focus-row__index">04</span><span>Backend</span></div>
+        <p className="hero-aside__note hero-sequence hero-sequence--9">Built around real workflows, not just screens.</p>
       </aside>
 
       <a className="hero-scroll" href="#about"><span>Scroll to explore</span><span className="hero-scroll__arrow" aria-hidden="true">↓</span></a>

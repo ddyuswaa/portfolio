@@ -1,7 +1,7 @@
 const groups = [
   {
     label: 'Backend',
-    items: ['PHP', 'Laravel', 'Livewire', 'Volt'],
+    items: ['PHP', 'Laravel', 'Livewire', 'Volt', 'Python', 'Laravel Octane'],
   },
   {
     label: 'Frontend',
@@ -17,11 +17,11 @@ const groups = [
   },
   {
     label: 'AI and design tools I use',
-    items: ['Claude', 'Gemini', 'ChatGPT', 'Codex', 'Grok', 'Qwen', 'Antigravity', 'Stitch'],
+    items: ['Claude', 'Gemini', 'ChatGPT', 'Codex', 'Grok', 'Qwen', 'Antigravity', 'Stitch', 'Cursor'],
   },
   {
     label: 'Learning',
-    items: ['Coddytech'],
+    items: ['Coddytech', 'FreeCodeCamp', 'Codecademy', 'MDN Web Docs', 'GeeksforGeeks', 'W3Schools'],
   },
 ];
 
