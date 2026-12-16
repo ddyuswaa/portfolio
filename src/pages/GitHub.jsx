@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 
-const GITHUB_USERNAME = 'xorea24';
+const GITHUB_USERNAME = 'ddyuswaa';
 const GITHUB_PROFILE_URL = `https://github.com/${GITHUB_USERNAME}`;
 const REPOS_API_URL = `https://api.github.com/users/${GITHUB_USERNAME}/repos?sort=updated&per_page=30`;
 const PROFILE_API_URL = `https://api.github.com/users/${GITHUB_USERNAME}`;
