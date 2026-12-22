@@ -32,8 +32,8 @@ export default function Contact() {
       <div className="site-container contact-layout">
         <div>
           <p className="section-index">05 / CONTACT</p>
-          <h2 id="contact-title">Let’s talk <span>Laravel.</span></h2>
-          <p className="contact-intro">I’m looking for an opportunity to grow as a Laravel developer.</p>
+          <h2 id="contact-title">Let’s talk <span>backend development.</span></h2>
+          <p className="contact-intro">I’m looking for an opportunity to grow as a backend developer.</p>
           <CTA />
         </div>
         <dl className="contact-list">

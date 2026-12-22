@@ -1,22 +1,22 @@
 const projects = [
   {
     number: '01',
-    category: 'LARAVEL',
+    category: 'BACKEND',
     title: 'Food POS',
-    description: 'A Laravel web app with admin, cashier, and kitchen roles.',
-    tech: ['Laravel', 'PHP'],
+    description: 'A web app with admin, cashier, and kitchen roles.',
+    tech: ['PHP'],
     visual: 'pos',
     visualLabel: 'ADMIN · CASHIER · KITCHEN',
     github: '',
   },
   {
     number: '02',
-    category: 'LARAVEL',
+    category: 'BACKEND',
     title: 'Warehouse Management System',
-    description: 'A multi-tenant system built in Laravel.',
-    tech: ['Laravel', 'PHP'],
+    description: 'A multi-tenant warehouse management system.',
+    tech: ['PHP'],
     visual: 'warehouse',
-    visualLabel: 'MULTI-TENANT · LARAVEL',
+    visualLabel: 'MULTI-TENANT · BACKEND',
     github: '',
   },
   {
@@ -58,7 +58,7 @@ export default function Projects() {
     <section className="section-block site-container" id="projects" aria-labelledby="projects-title">
       <div className="section-heading section-heading--row">
         <div><p className="section-index">03 / PROJECTS</p><h2 id="projects-title">Selected <span>work.</span></h2></div>
-        <p className="section-summary">Two Laravel applications shared by Joshua.</p>
+        <p className="section-summary">Two backend applications shared by Joshua.</p>
       </div>
       <div className="project-grid">
         {visibleProjects.map((project) => (
