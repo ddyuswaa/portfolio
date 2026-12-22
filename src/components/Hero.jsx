@@ -10,7 +10,7 @@ export default function Hero() {
           <span className="hero-title__accent hero-sequence hero-sequence--2">Backend developer</span>
         </h1>
         <p className="hero-intro hero-sequence hero-sequence--3">
-         Entry-Level Backend  Developer with hands-on experience building secure, multi-tenant web applications and implementing modern CI/CD workflows. Proficient in PHP, Laravel, MySQL, and developer. Skilled in gathering client requirements, writing maintainable code, and collaborating in team environments. Seeking to contribute clean architecture practices and problem-solving skills to a junior software development role.
+         Entry-level Backend Developer with hands-on experience building secure, multi-tenant web applications and implementing modern CI/CD workflows. Proficient in PHP and MySQL. Skilled in gathering client requirements, writing maintainable code, and collaborating in team environments. Seeking to contribute clean architecture practices and problem-solving skills to a junior software development role.
         </p>
         <div className="hero-actions hero-sequence hero-sequence--4">
           <a className="button button--primary" href="#projects">View projects <span aria-hidden="true">↘</span></a>
@@ -21,7 +21,7 @@ export default function Hero() {
 
       <aside className="hero-aside" aria-label="Focus areas">
         <div className="hero-aside__topline hero-sequence hero-sequence--2"><span>FOCUS</span><span>01 / 03</span></div>
-        <div className="focus-row hero-sequence hero-sequence--5"><span className="focus-row__index">01</span><span>Laravel</span></div>
+        <div className="focus-row hero-sequence hero-sequence--5"><span className="focus-row__index">01</span><span>Backend development</span></div>
         <div className="focus-row hero-sequence hero-sequence--6"><span className="focus-row__index">02</span><span>PHP</span></div>
         <div className="focus-row hero-sequence hero-sequence--7"><span className="focus-row__index">03</span><span>Web applications</span></div>
        <div className="focus-row hero-sequence hero-sequence--8"><span className="focus-row__index">04</span><span>Backend</span></div>

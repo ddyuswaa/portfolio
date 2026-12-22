@@ -1,7 +1,7 @@
 const groups = [
   {
     label: 'Backend',
-    items: ['PHP', 'Laravel', 'Livewire', 'Volt', 'Python', 'Laravel Octane'],
+    items: ['PHP', 'Livewire', 'Volt', 'Python'],
   },
   {
     label: 'Frontend',
@@ -16,12 +16,28 @@ const groups = [
     items: ['SQLite', 'MySQL'],
   },
   {
-    label: 'AI and design tools I use',
-    items: ['Claude', 'Gemini', 'ChatGPT', 'Codex', 'Grok', 'Qwen', 'Antigravity', 'Stitch', 'Cursor'],
+    label: 'AI tools I use',
+    wide: true,
+    items: [
+      'Stitch', 'Claude', 'Claude Duet', 'Gemini', 'Codex', 'Grok', 'OpenAI Chat', 'Antigravity',
+      'Qwen', 'Freebuff', 'Genora AI', 'Copilot', 'GitHub Copilot', 'Copilot CLI', 'OpenClaw', 'Cursor',
+    ],
   },
   {
-    label: 'Learning',
-    items: ['Coddytech', 'FreeCodeCamp', 'Codecademy', 'MDN Web Docs', 'GeeksforGeeks', 'W3Schools'],
+    label: 'Notes',
+    items: ['Notion', 'ClickUp'],
+  },
+  {
+    label: 'Study',
+    items: ['Coddytech', 'Roadmap.sh', 'FreeCodeCamp', 'Codecademy', 'MDN Web Docs', 'GeeksforGeeks', 'W3Schools'],
+  },
+  {
+    label: 'Design templates',
+    items: ['Getdesign.ai'],
+  },
+  {
+    label: 'Projects I have',
+    items: ['AI chatbot (Gemini API integration)', 'Portfolio', 'Image upload management system'],
   },
 ];
 
@@ -32,11 +48,14 @@ export default function Skills() {
         <div className="section-heading">
           <p className="section-index">02 / SKILLS</p>
           <h2 id="skills-title">Tools I work <span>with.</span></h2>
-          <p className="section-summary">Technologies, tools, and study platforms in my workflow.</p>
+          <p className="section-summary">Technologies, AI tools, study platforms, and projects in my workflow.</p>
         </div>
         <div className="skills-grid">
           {groups.map((group) => (
-            <div className="skill-group" key={group.label}>
+            <div
+              className={`skill-group${group.wide ? ' skill-group--wide' : ''}`}
+              key={group.label}
+            >
               <h3>{group.label}</h3>
               <ul className="skill-list">
                 {group.items.map((item) => <li key={item}>{item}</li>)}
