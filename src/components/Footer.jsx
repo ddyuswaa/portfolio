@@ -8,6 +8,7 @@ export default function Footer() {
         <a className="site-brand site-brand--footer" href="#home" aria-label="Back to home">J<span>.</span></a>
         <p>Joshua · Laravel / PHP Developer · Philippines</p>
         <div className="site-footer__actions">
+ 
           <div className="footer-social" aria-label="Social links">
             {socialLinks.map((social) => (
               <a
