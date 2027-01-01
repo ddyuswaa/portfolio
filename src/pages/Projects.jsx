@@ -1,35 +1,40 @@
+import tetrisShot from '../assets/tetris.png'
+import kabiseraShot from '../assets/kabisera.png';
+import aiShot from '../assets/ai.png';
+
 const projects = [
   {
     number: '01',
-    category: 'BACKEND',
-    title: 'Food POS',
-    description: 'A web app with admin, cashier, and kitchen roles.',
-    tech: ['PHP'],
-    visual: 'pos',
-    visualLabel: 'ADMIN · CASHIER · KITCHEN',
-    github: '',
+    category: 'WEB PROJECT',
+    title: 'Kabisera',
+    description: 'A website with a full-screen photo slideshow.',
+    tech: ['React', 'Laravel', 'PHP', 'MySQL', 'HTML', 'CSS', 'JavaScript'],
+    image: kabiseraShot,
+    github: 'https://slide.gt.tc/?i=1',
   },
   {
     number: '02',
-    category: 'BACKEND',
-    title: 'Warehouse Management System',
-    description: 'A multi-tenant warehouse management system.',
-    tech: ['PHP'],
-    visual: 'warehouse',
-    visualLabel: 'MULTI-TENANT · BACKEND',
+    category: 'GAME',
+    title: 'Tetris Game',
+    image: tetrisShot,
+    description: 'A playable Tetris game in the browser.',
+    tech: ['HTML', 'CSS', 'JavaScript', 'React'],
+    visual: 'game',
+    visualLabel: 'PLAYABLE IN THE BROWSER',
+    live: 'https://ddyuswaa.github.io/tetris-game/',
     github: '',
   },
   {
     number: '03',
     category: 'AI PROJECT',
-    title: '',
-    description: '',
-    tech: ['Gemini API'],
+    title: 'AI Chatbot',
+    image: aiShot,
+    description: 'Gemini API AI',
+    tech: ['Gemini API', 'React', 'HTML', 'CSS', 'JavaScript'],
     status: '',
     visual: 'ai',
     visualLabel: 'GEMINI API',
     github: '',
-    hidden: true,
   },
 ];
 
@@ -37,15 +42,19 @@ function ProjectVisual({ project }) {
   return (
     <div className={`project-visual project-visual--${project.visual}`} aria-hidden="true">
       <span className="project-visual__index">PROJECT / {project.number}</span>
-      <div className="project-visual__mark">
-        {project.visual === 'pos' ? (
-          <div className="role-stack"><span>ADMIN</span><span>CASHIER</span><span>KITCHEN</span></div>
-        ) : project.visual === 'warehouse' ? (
-          <div className="warehouse-mark"><span className="warehouse-mark__bar" /><span className="warehouse-mark__bar" /><span className="warehouse-mark__bar" /><span className="warehouse-mark__bar" /></div>
-        ) : (
-          <div className="role-stack"><span>GEMINI API</span></div>
-        )}
-      </div>
+      {project.image ? (
+        <img className="project-visual__image" src={project.image} alt={`${project.title} screenshot`} />
+      ) : (
+        <div className="project-visual__mark">
+          {project.visual === 'pos' ? (
+            <div className="role-stack"><span>ADMIN</span><span>CASHIER</span><span>KITCHEN</span></div>
+          ) : project.visual === 'warehouse' ? (
+            <div className="warehouse-mark"><span className="warehouse-mark__bar" /><span className="warehouse-mark__bar" /><span className="warehouse-mark__bar" /><span className="warehouse-mark__bar" /></div>
+          ) : (
+            <div className="role-stack"><span>GEMINI API</span></div>
+          )}
+        </div>
+      )}
       <span className="project-visual__caption">{project.visualLabel}</span>
     </div>
   );
@@ -58,7 +67,7 @@ export default function Projects() {
     <section className="section-block site-container" id="projects" aria-labelledby="projects-title">
       <div className="section-heading section-heading--row">
         <div><p className="section-index">03 / PROJECTS</p><h2 id="projects-title">Selected <span>work.</span></h2></div>
-        <p className="section-summary">Two backend applications shared by Joshua.</p>
+        <p className="section-summary">Backend applications and a browser game shared by Joshua.</p>
       </div>
       <div className="project-grid">
         {visibleProjects.map((project) => (
@@ -75,11 +84,13 @@ export default function Projects() {
                 {project.tech.map((item) => <li key={item}>{item}</li>)}
               </ul>
               <div className="repo-placeholder">
-                <span>GitHub</span>
-                {project.github ? (
-                  <a className="contact-link" href={project.github} target="_blank" rel="noreferrer">View repository ↗</a>
+                <span>{project.live ? 'Live project' : 'GitHub'}</span>
+                {project.live ? (
+                  <a className="contact-link" href={project.live} target="_blank" rel="noreferrer">Play game ↗</a>
+                ) : project.github ? (
+                  <a className="contact-link" href={project.github} target="_blank" rel="noreferrer">View slideshow ↗</a>
                 ) : (
-                  <span>[link]</span>
+                  <span></span>
                 )}
               </div>
             </div>

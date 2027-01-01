@@ -1,4 +1,4 @@
-# Joshua — Backend Developer Portfolio
+# Joshua — Software Developer Portfolio
 
 A responsive one-page portfolio built with the existing React, Vite, and Tailwind CSS project stack.
 
